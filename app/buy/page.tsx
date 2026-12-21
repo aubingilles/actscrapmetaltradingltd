@@ -195,10 +195,10 @@ export default function BuyScrapPage() {
               Get Quote Now
             </Link>
             <a 
-              href="tel:+447367067827" 
+              href="tel:+447735870724" 
               className="border-2 border-white text-white px-8 py-4 rounded-lg text-lg font-semibold hover:bg-white hover:text-blue-900 transition-colors whitespace-nowrap cursor-pointer"
             >
-              Call: +44 7367067827
+              Call: +44 7735870724
             </a>
           </div>
         </div>

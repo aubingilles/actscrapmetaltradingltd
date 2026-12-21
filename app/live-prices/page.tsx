@@ -246,7 +246,7 @@ export default function LivePricesPage() {
                 Get Quote Now
               </a>
               <a 
-                href="tel:+447367067827" 
+                href="tel:+447735870724" 
                 className="border-2 border-purple-600 text-purple-600 px-8 py-4 rounded-lg text-lg font-semibold hover:bg-purple-600 hover:text-white transition-colors text-center whitespace-nowrap cursor-pointer flex items-center justify-center"
               >
                 <div className="w-5 h-5 flex items-center justify-center mr-2">

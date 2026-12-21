@@ -138,7 +138,7 @@ export default function TermsConditionsPage() {
                 For questions about these Terms and Conditions, please contact us:
               </p>
               <div className="bg-gray-50 p-4 rounded-lg">
-                <p className="text-gray-600">Phone: +44 7367067827</p>
+                <p className="text-gray-600">Phone: +44 7735870724</p>
                 <p className="text-gray-600">WhatsApp: +44 7367067827</p>
                 <p className="text-gray-600">Email: info@actscrapmetaltradingltd.uk</p>
                 <p className="text-gray-600">Address: 44 F S ACCOUNTANTS LTD YORK STREET, CLITHEROE, ENGLAND BB7 2DL</p>

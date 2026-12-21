@@ -156,7 +156,7 @@ export default function ServicesPage() {
                 <i className="ri-phone-line text-2xl"></i>
               </div>
               <h3 className="text-lg font-semibold mb-2">Phone Support</h3>
-              <p className="text-blue-100">+44 7367067827</p>
+              <p className="text-blue-100">+44 7735870724</p>
             </div>
             
             <div>

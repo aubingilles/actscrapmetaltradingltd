@@ -228,7 +228,7 @@ export default function AboutPage() {
                     <div className="w-6 h-6 flex items-center justify-center mr-3">
                       <i className="ri-phone-line text-purple-600"></i>
                     </div>
-                    <span className="text-gray-600">+44 7367067827</span>
+                    <span className="text-gray-600">+44 7735870724</span>
                   </div>
                   <div className="flex items-center">
                     <div className="w-6 h-6 flex items-center justify-center mr-3">

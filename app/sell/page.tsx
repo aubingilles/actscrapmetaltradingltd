@@ -69,10 +69,10 @@ export default function SellScrapPage() {
                   Get Instant Quote
                 </Link>
                 <a 
-                  href="tel:+447367067827" 
+                  href="tel:+447735870724" 
                   className="border-2 border-white text-white px-8 py-4 rounded-lg text-lg font-semibold hover:bg-white hover:text-gray-800 transition-colors text-center whitespace-nowrap cursor-pointer"
                 >
-                  Call Now: +44 7367067827
+                  Call Now: +44 7735870724
                 </a>
               </div>
             </div>

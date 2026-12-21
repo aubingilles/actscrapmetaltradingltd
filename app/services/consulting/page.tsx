@@ -337,10 +337,10 @@ export default function ConsultingPage() {
                 Book Free Consultation
               </Link>
               <a
-                href="tel:+447367067827"
+                href="tel:+447735870724"
                 className="border border-white text-white px-8 py-4 rounded-lg text-lg font-semibold hover:bg-white/10 transition-colors cursor-pointer whitespace-nowrap"
               >
-                Call +44 7367067827
+                Call +44 7735870724
               </a>
             </div>
           </div>

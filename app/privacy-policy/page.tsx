@@ -124,7 +124,7 @@ export default function PrivacyPolicyPage() {
                 <p className="text-gray-800 font-medium">ACT SCRAP METAL TRADING LTD</p>
                 <p className="text-gray-600">44 F S ACCOUNTANTS LTD YORK STREET</p>
                 <p className="text-gray-600">CLITHEROE, ENGLAND BB7 2DL</p>
-                <p className="text-gray-600">Phone: +44 7367067827</p>
+                <p className="text-gray-600">Phone: +44 7735870724</p>
                 <p className="text-gray-600">Email: info@actscrapmetaltradingltd.uk</p>
               </div>
             </section>

@@ -115,7 +115,7 @@ Submitted: ${new Date().toLocaleString()}
     } catch (error) {
       console.error('Form submission error:', error);
       setSubmitError(
-        'Sorry, there was an error submitting your quote request. Please try again or contact us directly at +44 7367067827.'
+        'Sorry, there was an error submitting your quote request. Please try again or contact us directly at +44 7735870724.'
       );
     } finally {
       setIsSubmitting(false);
@@ -138,7 +138,7 @@ Submitted: ${new Date().toLocaleString()}
               <div className="bg-purple-50 border border-purple-200 rounded-lg p-4 mb-6">
                 <p className="text-sm text-purple-800">
                   <strong>What happens next?</strong><br />
-                  Our team will review your requirements and contact you with a competitive quote. For urgent requests, please call us directly at +44 7367067827.
+                  Our team will review your requirements and contact you with a competitive quote. For urgent requests, please call us directly at +44 7735870724.
                 </p>
               </div>
               <button
@@ -397,7 +397,7 @@ Submitted: ${new Date().toLocaleString()}
                     <div className="w-4 h-4 flex items-center justify-center mr-3">
                       <i className="ri-phone-line"></i>
                     </div>
-                    <span>Phone: +44 7367067827</span>
+                    <span>Phone: +44 7735870724</span>
                   </div>
                   <div className="flex items-center">
                     <div className="w-4 h-4 flex items-center justify-center mr-3">
