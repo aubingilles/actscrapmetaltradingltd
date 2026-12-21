@@ -130,7 +130,7 @@ export default function ContactPage() {
                   </div>
                   <div>
                     <h3 className="text-lg font-semibold text-gray-900 mb-2">Phone</h3>
-                    <p className="text-gray-600">+44 7367067827</p>
+                    <p className="text-gray-600">+44 7735870724</p>
                   </div>
                 </div>
 

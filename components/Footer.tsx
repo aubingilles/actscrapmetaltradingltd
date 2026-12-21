@@ -32,7 +32,7 @@ export default function Footer() {
                 <div className="w-4 h-4 flex items-center justify-center mr-2">
                   <i className="ri-phone-line"></i>
                 </div>
-                <span>{t('phone')}: +44 7367067827</span>
+                <span>{t('phone')}: +44 7735870724</span>
               </div>
               <div className="flex items-center text-sm text-gray-300">
                 <div className="w-4 h-4 flex items-center justify-center mr-2">
